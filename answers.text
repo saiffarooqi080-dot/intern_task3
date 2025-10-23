@@ -1,0 +1,35 @@
+# SQL Basic Query Concepts - Interview Questions Answers
+
+## 1. What does SELECT do?
+The **SELECT** statement is the core command in SQL used for **data retrieval** (Projection). It specifies which columns, expressions, or data points should be pulled from the database tables into the result set.
+
+## 2. How do you filter rows?
+Rows are filtered using the **WHERE** clause. The `WHERE` clause applies one or more conditions to the data, and only rows that satisfy the condition (evaluate to TRUE) are included in the final output. This is the foundation of **Filtering**.
+
+## 3. What is LIKE '%value%'?
+**LIKE** is an operator for **pattern matching**. The **percent sign (%)** is a wildcard that matches zero or more characters. The pattern `'%value%'` means the result must **contain** 'value' anywhere within the string, making it useful for partial searches (e.g., finding all emails containing '@example.com').
+
+## 4. What is BETWEEN used for?
+The **BETWEEN** operator is used in the `WHERE` clause to select values that fall within a specified **inclusive range** (meaning the boundary values are included). It is commonly used for numbers and dates.
+* **Example**: Finding prices between $25.00 and $100.00.
+
+## 5. How do you limit output rows?
+The **LIMIT** clause is used to restrict the number of records returned by a query. It is typically used with `ORDER BY` to retrieve the top or bottom N records (e.g., the top 5 most recent orders).
+
+## 6. Difference between = and IN
+* **= (Equality)**: Checks if a value is **equal** to a **single** specific value.
+* **IN**: Checks if a value is equal to **any** value within a specified **list** of values. It's often used as a concise alternative to multiple `OR` conditions.
+
+## 7. How to sort in descending order?
+You use the **ORDER BY** clause followed by the column name and the keyword **DESC** (Descending).
+* **Example**: `ORDER BY price DESC` sorts products from the highest price to the lowest.
+
+## 8. What is aliasing?
+**Aliasing** is giving a column or table a temporary, substitute name (an alias) within the context of a single query, using the **AS** keyword. This improves readability, especially for calculated columns or complex table joins.
+
+## 9. Explain DISTINCT.
+The **DISTINCT** keyword is used immediately after `SELECT` to eliminate **duplicate** records from the result set. It ensures that every returned row or combination of values is unique.
+* **Example**: Getting a unique list of all shipping addresses from the `Orders` table.
+
+## 10. What is the default sort order?
+The default sort order when using the **ORDER BY** clause without specifying `ASC` or `DESC` is **ASC** (Ascending). This means sorting from smallest to largest (numbers), A to Z (text), or oldest to newest (dates).
